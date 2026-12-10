@@ -1,0 +1,28 @@
+MADHAV LABS — INTEGRATION PLANNING CHECKLIST
+
+Scope
+[ ] Representative service or workload
+[ ] Relevant hosts and dependencies
+[ ] Operational questions to answer
+[ ] Required metrics, logs, events, or traces
+
+Connection
+[ ] Confirm supported technology and deployment
+[ ] Confirm collection method and data types
+[ ] Review agent or collector requirements
+[ ] Review credentials, permissions, and network access
+[ ] Assign connection and credential owners
+
+Data boundaries
+[ ] Review retention and processing location
+[ ] Keep secrets out of telemetry
+[ ] Review filtering, sampling, and attribute cardinality
+[ ] Agree on handling of personal or sensitive information
+
+Validation
+[ ] Verify expected signals from a bounded workload
+[ ] Check service and environment context
+[ ] Review operational usefulness and cost
+[ ] Document expansion and disablement plans
+
+Confirm requirements with the Madhav Labs team at http://localhost:5173/request-demo/

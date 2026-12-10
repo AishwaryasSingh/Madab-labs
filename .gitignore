@@ -1,0 +1,17 @@
+# Local dependencies and Python caches
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Local request data and environment settings
+.local/
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Logs and operating system files
+*.log
+.DS_Store
+Thumbs.db

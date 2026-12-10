@@ -1,0 +1,28 @@
+MADHAV LABS — INCIDENT INVESTIGATION CHECKLIST
+
+Impact
+[ ] Affected service and environment
+[ ] User-facing symptom and scope
+[ ] Incident start time
+[ ] Investigation owner
+
+Evidence
+[ ] Relevant metrics, logs, and traces
+[ ] Service and dependency relationships
+[ ] Recent changes and a concise timeline
+[ ] Evidence supporting the current explanation
+[ ] Evidence that could disprove the explanation
+
+Response
+[ ] Proposed action and expected effect
+[ ] Approval and permission requirements
+[ ] Response owner and action time
+[ ] Rollback condition
+
+Recovery
+[ ] Original symptom checked
+[ ] Relevant service signals checked
+[ ] Remaining uncertainty recorded
+[ ] Runbook, alert, and follow-up updates assigned
+
+Explore practical guides at http://localhost:5173/documentation/
